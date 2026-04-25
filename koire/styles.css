@@ -1,0 +1,70 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f5e6e6; /* softer, cleaner background */
+    line-height: 1.6;
+}
+
+/* HEADER */
+header {
+    background-color: #2e7d32;
+    color: white;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+header img {
+    height: 90px;
+    border-radius: 70%; /* makes logo slightly rounded */
+}
+
+/* NAVIGATION */
+nav {
+    background: #1b5e20;
+    padding: 12px;
+    text-align: center;
+}
+
+nav a {
+    color: rgb(245, 244, 244);
+    margin: 0 12px;
+    text-decoration:lch(from color l c h);
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ffeb3b;
+}
+
+/* MAIN CONTAINER */
+.container {
+    padding: 20px;
+    max-width: 900px;
+    margin: auto;
+}
+
+/* HEADINGS */
+h2 {
+    color: #2e7d32;
+    margin-top: 20px;
+}
+
+/* IMAGES (rounded + high quality look) */
+.container img {
+    width: 100%;
+    max-width: 900px;
+    height: auto;
+    display: block;
+    margin: 15px auto;
+    border-radius: 18px; /* rounded corners */
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2); /* soft depth */
+    transition: transform 0.3s ease;
+}
+
+/* hover effect for images */
+.container img:hover {
+    transform: scale(1.02);
+}
